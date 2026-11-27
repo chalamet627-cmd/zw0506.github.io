@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An academic profile covering clinical sciences, population genomics, and human genetic diversity.">
+  <meta name="theme-color" content="#f3f1ec">
+  <meta name="library-title" content="Zijie Wang — Academic Website">
+  <meta name="library-category" content="reports">
+  <meta name="library-tags" content="Academic Profile, Population Genetics, Population Genomics">
+  <meta name="library-description" content="Academic profile, research interests, projects, publications, and education.">
+  <meta name="library-project" content="Zijie Wang Academic Website">
+  <meta name="library-created" content="2026-11-27">
+  <title>Academic Website</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/content.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+    <symbol id="icon-person" viewBox="0 0 24 24">
+      <circle cx="12" cy="7.5" r="4"></circle><path d="M4.5 22a7.5 7.5 0 0 1 15 0"></path>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path>
+    </symbol>
+    <symbol id="icon-book" viewBox="0 0 24 24">
+      <path d="M12 21c-2.2-1.8-5.1-2.6-9-2.6V4c3.9 0 6.8.8 9 2.6C14.2 4.8 17.1 4 21 4v14.4c-3.9 0-6.8.8-9 2.6Zm0-14.4V21"></path>
+    </symbol>
+    <symbol id="icon-education" viewBox="0 0 24 24">
+      <path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v5c2.8 3.2 9.2 3.2 12 0v-5m4-2v6"></path>
+    </symbol>
+    <symbol id="icon-link" viewBox="0 0 24 24">
+      <path d="m10 13 4-4m-6 7-2 2a3.5 3.5 0 0 1-5-5l4-4a3.5 3.5 0 0 1 5 0m4-1 2-2a3.5 3.5 0 0 1 5 5l-4 4a3.5 3.5 0 0 1-5 0" transform="translate(1 0)"></path>
+    </symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-shell">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="home-link" href="#home" aria-current="location">Home</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-links" hidden>
+        Menu <svg class="icon chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+      </button>
+      <ul class="nav-links" id="primary-links">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#research-interests">Research Interests</a></li>
+        <li><a href="#research-projects">Research Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main id="main" tabindex="-1">
+      <header class="profile" id="home" tabindex="-1">
+        <div class="portrait" id="portrait">
+          <svg class="icon" aria-hidden="true"><use href="#icon-person"></use></svg>
+          <span>Photo pending</span>
+        </div>
+        <div class="profile-copy">
+          <h1 id="name">Academic Profile</h1>
+          <ul id="profile-links" class="profile-links" aria-label="Profile links"></ul>
+        </div>
+      </header>
+
+      <noscript><p class="notice">Enable JavaScript to load the academic profile from the local content file.</p></noscript>
+
+      <div class="overview">
+        <section id="about" aria-labelledby="about-title" tabindex="-1">
+          <h2 id="about-title">About Me</h2>
+          <p id="bio" class="bio"></p>
+        </section>
+
+        <section id="research-interests" aria-labelledby="research-interests-title" tabindex="-1">
+          <h2 id="research-interests-title">Research Interests</h2>
+          <ul id="interests" class="interest-list"></ul>
+        </section>
+
+        <section id="research-projects" aria-labelledby="research-projects-title" tabindex="-1">
+          <h2 id="research-projects-title">Research Projects</h2>
+          <div class="projects" id="projects"></div>
+        </section>
+
+        <nav class="section-nav" aria-label="Academic profile sections">
+          <a class="section-card" href="#publications">
+            <svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg>
+            <span class="card-title">Publications</span>
+            <span class="card-description">Papers and DOI links</span>
+          </a>
+          <a class="section-card" href="#education">
+            <svg class="icon" aria-hidden="true"><use href="#icon-education"></use></svg>
+            <span class="card-title">Education</span>
+            <span class="card-description">Programmes and dates</span>
+          </a>
+          <a class="section-card" href="#contact">
+            <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+            <span class="card-title">Contact</span>
+            <span class="card-description">Email and online profiles</span>
+          </a>
+        </nav>
+      </div>
+
+      <section class="profile-section" id="publications" aria-labelledby="publications-title" tabindex="-1">
+        <h2 id="publications-title">Publications</h2>
+        <div id="publication-list"></div>
+      </section>
+
+      <section class="profile-section" id="education" aria-labelledby="education-title" tabindex="-1">
+        <h2 id="education-title">Education</h2>
+        <ul class="timeline" id="timeline"></ul>
+      </section>
+
+      <section class="profile-section" id="contact" aria-labelledby="contact-title" tabindex="-1">
+        <h2 id="contact-title">Contact</h2>
+        <div id="contact-content"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span id="copyright">Academic Website</span>
+      <a href="#home">Back to top</a>
+    </footer>
+  </div>
+</body>
+</html>
