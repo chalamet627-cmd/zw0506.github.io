@@ -38,13 +38,13 @@ const siteContent = {
   education: [
     {
       institution: 'Chongqing Medical University',
-      programme: 'Clinical Medicine',
+      programme: 'Undergraduate | Clinical Medicine',
       start: '2023-09',
       end: '2028-06',
     },
     {
       institution: 'University of Leicester',
-      programme: 'Clinical Sciences',
+      programme: 'Undergraduate | Clinical Sciences',
       start: '2023-09',
       end: '2028-06',
     },

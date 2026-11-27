@@ -129,6 +129,7 @@ h3 { font-size: 1.4rem; }
 .profile-link, .doi { max-width: 100%; }
 
 .overview { display: grid; gap: clamp(1.45rem, 2.75vw, 2.15rem); padding-block: 2.5rem; }
+#research-interests, #research-projects { margin-block-start: 1lh; }
 .bio { max-width: 72ch; color: var(--muted); font-size: 1.125rem; }
 .interest-list { display: flex; flex-wrap: wrap; gap: .55rem .7rem; }
 .interest-list li {
@@ -161,24 +162,7 @@ h3 { font-size: 1.4rem; }
 .project-body { padding: 1rem 1.15rem; color: var(--muted); }
 .project-body a { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: .25rem; }
 
-.section-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
-.section-card {
-  display: grid;
-  align-content: start;
-  justify-items: start;
-  min-height: 8.15rem;
-  gap: .16rem;
-  padding: 1.05rem 1.2rem;
-  border-radius: .9rem;
-  background: var(--surface);
-  text-decoration: none;
-}
-.section-card .icon { margin-bottom: .35rem; color: var(--primary); }
-.section-card:hover { background: var(--secondary); transform: translateY(-2px); }
-.section-card:hover .card-title { text-decoration: underline; }
-.section-card:active { transform: translateY(0); }
-.card-title { font-size: 1.25rem; }
-.card-description, .entry-meta, .notice { color: var(--muted); font-size: 1rem; }
+.entry-meta, .notice { color: var(--muted); font-size: 1rem; }
 
 .profile-section { padding-block: 1.25rem 2.25rem; }
 .publication-list li + li { padding-top: .8rem; border-top: 1px solid var(--line); }
@@ -221,7 +205,7 @@ h3 { font-size: 1.4rem; }
 
 @media (prefers-reduced-motion: no-preference) {
   .profile > * { animation: enter .42s ease-out both; }
-  .section-card, .project summary, .chevron { transition: background-color .18s ease, transform .18s ease; }
+  .project summary, .chevron { transition: background-color .18s ease, transform .18s ease; }
   @keyframes enter {
     from { opacity: 0; transform: translateY(5px); }
     to { opacity: 1; transform: translateY(0); }
@@ -254,15 +238,13 @@ h3 { font-size: 1.4rem; }
   h2 { margin-bottom: .55em; }
   .bio { font-size: 1.0625rem; }
   .interest-list li { padding-inline: .6rem; font-size: .95rem; }
-  .section-nav { grid-template-columns: 1fr; gap: .6rem; }
-  .section-card { min-height: 0; padding: .85rem 1rem; }
   .profile-section { padding-block: 1.65rem; }
   .timeline li { grid-template-columns: 1fr; gap: .2rem; }
 }
 
 @media print {
   body, .site-shell { padding: 0; border: none; background: white; }
-  .site-nav, .skip-link, .section-nav, .profile-links, .site-footer a { display: none; }
+  .site-nav, .skip-link, .profile-links, .site-footer a { display: none; }
   .profile { padding-block: 1rem; }
   .overview, .profile-section { padding-block: 1rem; }
   .profile h1 { font-size: 2.6rem; }
